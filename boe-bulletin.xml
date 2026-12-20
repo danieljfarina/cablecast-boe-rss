@@ -6,23 +6,7 @@
     <description>Upcoming Board of Education Programs</description>
     <link>https://danieljfarina.github.io/cablecast-boe-rss/</link>
 
-    <item>
-  <title>BOE Bulletin</title>
-  <guid isPermaLink="false">2026-12-20-https://drive.google.com/uc?export=view&amp;id=1trCgLz1zqXoxFKbxEWjKf_UsfBkavlt8</guid>
-  <pubDate>2026-12-20</pubDate>
-  <enclosure
-    url="https://drive.google.com/uc?export=view&amp;id=1trCgLz1zqXoxFKbxEWjKf_UsfBkavlt8"
-    type="img/jpg" />
-</item>
-<item>
-  <title>BOE Bulletin</title>
-  <guid isPermaLink="false">2026-12-20-https://drive.google.com/uc?export=view&amp;id=1w1QHV-gYw6_LpKvx4lXzYsyX44MD_PDP</guid>
-  <pubDate>2026-12-20</pubDate>
-  <enclosure
-    url="https://drive.google.com/uc?export=view&amp;id=1w1QHV-gYw6_LpKvx4lXzYsyX44MD_PDP"
-    type="img/jpg" />
-</item>
-
+    
 
   </channel>
 </rss>
